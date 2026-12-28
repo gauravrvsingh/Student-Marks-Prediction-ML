@@ -1,3 +1,5 @@
+> **Note:** This is the original notebook version. The maintained Streamlit app version lives at [Student-Marks-Prediction-ML-](https://github.com/gauravrvsingh/Student-Marks-Prediction-ML-).
+
 🎓 Student Marks Prediction Using Machine Learning
 
 📌 Project Overview
